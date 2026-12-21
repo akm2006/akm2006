@@ -1,29 +1,31 @@
 <div align="center">
   <a href="https://github.com/akm2006">
-    <img src="assets/avatar.png" width="96" height="96" alt="Aakash Mandal" style="border-radius: 16px; border: 2px solid #27272a;" />
+    <img src="assets/avatar.png" width="96" height="96" alt="Aakash Mandal" />
   </a>
-  <h1 align="center" style="margin-top: 14px; margin-bottom: 4px;">Aakash Mandal</h1>
-  <p align="center">
+  <h1>Aakash Mandal</h1>
+  <p>
     <strong>Systems &amp; Protocol Infrastructure Engineer</strong><br />
-    <em>Non-Custodial Execution Layers &bull; Zero-Knowledge Settlement &bull; Autonomous Payment Rails &bull; Embedded DSP</em>
+    <em>Windows / Rust Networking &bull; DeFi Settlement &amp; Execution Layers &bull; Zero-Knowledge &bull; Embedded DSP</em>
   </p>
-  <p align="center">
+  <p>
+    <a href="https://aakash-portfolio-lyart.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-aakash--portfolio-09090b?style=flat-square&logo=vercel&logoColor=white&labelColor=18181b" alt="Portfolio" /></a>
     <a href="https://x.com/aakashbeyond"><img src="https://img.shields.io/badge/X-@aakashbeyond-09090b?style=flat-square&logo=x&logoColor=white&labelColor=18181b" alt="X @aakashbeyond" /></a>
     <a href="mailto:aakashmandal10@gmail.com"><img src="https://img.shields.io/badge/Email-aakashmandal10@gmail.com-09090b?style=flat-square&logo=gmail&logoColor=white&labelColor=18181b" alt="Email" /></a>
     <a href="https://www.linkedin.com/in/aakash-mandal"><img src="https://img.shields.io/badge/LinkedIn-aakash--mandal-09090b?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=18181b" alt="LinkedIn" /></a>
-    <img src="https://img.shields.io/badge/Location-Kolkata%2C%20India-09090b?style=flat-square&logo=google-maps&logoColor=EA4335&labelColor=18181b" alt="Location" />
-    <img src="https://img.shields.io/badge/Focus-Core%20%26%20Protocol%20Engineering-ffd600?style=flat-square&logoColor=black&labelColor=18181b" alt="Focus" />
+    <img src="https://img.shields.io/badge/Kolkata%2C%20India-09090b?style=flat-square&logo=google-maps&logoColor=EA4335&labelColor=18181b" alt="Location" />
   </p>
 </div>
 
 ---
 
-### ⚡ Signal Architecture & Focus Areas
+### Focus Areas
 
-Building high-throughput SVM instruction parsers, confidential Soroban protocols, and scoped smart account execution layers where users never surrender capital custody.
+Building lean native Windows networking tools, on-chain admission and execution layers, confidential Soroban protocols, and scoped smart account systems.
 
-| Metric / Dimension | Implementation & Architecture | Technical Moat |
+| Area | Implementation | Engineering Detail |
 | :--- | :--- | :--- |
+| **Native Windows Networking** | **LARP** (`v1.0.0`, Rust / Win32) | ~4–5 MB idle RAM tray switcher embedding WireGuardNT, MASQUE `:443`, and dynamic WFP kill switch |
+| **DeFi Settlement Scheduling** | **AquaQoS** (1inch Aqua & SwapVM) | Custom `CAPACITY_GUARD` opcode (`0x05`) + restricted vault guarding shared ERC-20 inventory |
 | **Sub-200ms Feed** | **Solana SVM Yellowstone gRPC Ingestion** | Custom Rust Carbon instruction parser & Redis atomic deduplication |
 | **On-Chain ZK Verifier** | **Stellar Soroban Shielded Vault** | Circom Groth16 circuit proofs over native Soroban BN254 host functions |
 | **Autonomous Rails** | **Machine-to-Machine HTTP Micropayments** | Stateless x402 protocol + scoped MetaMask ERC-7710/7715 delegations |
@@ -31,23 +33,74 @@ Building high-throughput SVM instruction parsers, confidential Soroban protocols
 
 ---
 
-### 🚀 Flagship Systems & Protocol Deployments
+### Flagship Projects
 
-#### 1. [Stellalpha](https://stellalpha.xyz) — Autonomous Non-Custodial Intent & Execution Layer
-> *Sub-second trade intent detection and allocation-weight execution on Solana SVM.*
+#### 1. [LARP](https://github.com/akm2006/larp) — Lightweight Adaptive Routing Panel for Windows
+> *Native Rust/Win32 tray switcher for Cloudflare WARP, WireGuard, OpenVPN, AmneziaWG, and per-site/app Smart Routing.*
 
-- **Problem:** Copy-trading bots blindly mirror raw wallet transactions. Heterogeneous follower balances cause catastrophic portfolio drift, front-running slippage, and custodial key risk.
-- **Architecture:** 
-  - Dual ingestion pipeline pairing **Yellowstone gRPC** (~200ms signature capture) with **Helius Enhanced Webhooks** and Upstash Redis atomic locks.
-  - Custom Rust **SevenLabs Carbon SVM parser** decoding instructions at the source for Jupiter, Raydium, and Meteora.
-  - On-chain Anchor vault program (`stellalpha_vault`) implementing isolated `UserVault -> TraderState` PDAs with delegated Jupiter swap policies (zero withdrawal rights).
-  - Asymmetric execution policy that drops stale BUYs older than 10s while guaranteeing exits.
-- **Tech Stack:** `Solana SVM` &bull; `Rust` &bull; `Anchor` &bull; `Yellowstone gRPC` &bull; `SevenLabs Carbon` &bull; `Jupiter SDK` &bull; `Redis` &bull; `TypeScript`
-- **Verified Links:** [Live App (stellalpha.xyz)](https://stellalpha.xyz) &bull; [App Repository](https://github.com/akm2006/stellalpha) &bull; [Vault Program Repository](https://github.com/akm2006/stellalpha_vault) &bull; [Whitepaper (PDF)](https://stellalpha.xyz/whitepaper.pdf) &bull; [DoraHacks BUIDL](https://dorahacks.io/buidl/32072)
+- **Problem:** Official VPN and WARP clients idle at 150–510 MB RAM behind Electron/Flutter UIs and force all-or-nothing toggling whenever banking, UPI, or streaming sites reject a VPN exit IP.
+- **Shipped:**
+  - Single native Win32 tray app at **~4–5 MB private RAM** and `0.00 s` idle CPU, packaged as a **~3.15 MiB** installer with signed `wireguard.dll` and `wintun.dll` — **0 daily UAC prompts** via least-privilege service DACLs.
+  - Built-in WireGuardNT enrollment, native Rust TLS/HTTP2 **MASQUE (`:443`)** fallback, multi-server VPN pool with parallel RTT probes and failover, and crash-safe **Dynamic WFP Kill Switch & App Leak Lock**.
+  - **Smart Routing** across Direct, WARP, and VPN lanes via local PAC + HTTP/SOCKS5 proxy (optional TLS ClientHello split) and optional headless `sing-box` per-app TUN routing.
+- **Stack:** `Rust` &bull; `Win32` &bull; `WireGuardNT` &bull; `Wintun / MASQUE` &bull; `WFP` &bull; `PAC / SOCKS5` &bull; `sing-box`
+- **Links:** [Repository](https://github.com/akm2006/larp) &bull; [v1.0.0 Release](https://github.com/akm2006/larp/releases/tag/v1.0.0) &bull; [Pre-1.0 History (`larp-dev`)](https://github.com/akm2006/larp-dev) &bull; [![CI](https://github.com/akm2006/larp/actions/workflows/ci.yml/badge.svg)](https://github.com/akm2006/larp/actions/workflows/ci.yml)
+
+<details>
+  <summary>Preview screenshots</summary>
+  <br />
+  <table>
+    <tr>
+      <td align="center" width="32%">
+        <img src="https://raw.githubusercontent.com/akm2006/larp/main/assets/screenshots/tray-flyout.png" alt="LARP Tray Flyout" /><br />
+        <sub><b>Tray Flyout</b> — 1-click mode switching</sub>
+      </td>
+      <td align="center" width="68%">
+        <img src="https://raw.githubusercontent.com/akm2006/larp/main/assets/screenshots/smart-routing-websites.png" alt="LARP Smart Routing Websites" /><br />
+        <sub><b>Smart Routing</b> — presets, categories &amp; custom rules</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 
-#### 2. [Vayyl](https://vayyl.vercel.app) — Confidential Settlement Infrastructure for Stellar Soroban
+#### 2. [AquaQoS](https://aquaqos.vercel.app) — Protected-Capacity Scheduling on 1inch Aqua & SwapVM
+> *Admission guard and restricted maker vault preventing shared-inventory settlement failures across independent Aqua strategies.*
+
+- **Problem:** Aqua tracks virtual balances independently per strategy while real ERC-20 inventory stays shared — sibling strategies can each quote as funded, then fail at final token transfer on the second fill.
+- **Shipped:**
+  - Custom SwapVM instruction **`CAPACITY_GUARD` (opcode `0x05`)** paired with a restricted maker vault (`AquaQoSVault.sol`) checking real balance, allowance, and transaction-scoped reservations *before* canonical Aqua settlement.
+  - Protects configured entitlements (**guaranteed**), keeps excess inventory available (**burstable**), and reverts unservable fills with `InsufficientCapacity` ahead of transfer.
+  - Verified with **30 Solidity tests**, **3 × 256 fuzz runs**, **327,168 bounded capacity-model cases**, **239 replayed transactions**, **22 Sepolia transactions** (Sourcify exact-match), and an authenticated Ethereum-fork DAI/WETH proof. Gas overhead (~84.8% low-contention) and v0 limits are documented explicitly. *(Scoped engineering prototype, not an external audit.)*
+- **Stack:** `Solidity 0.8.30` &bull; `1inch Aqua / SwapVM` &bull; `Hardhat 3` &bull; `forge-std` &bull; `Next.js` &bull; `TypeScript`
+- **Links:** [Live App](https://aquaqos.vercel.app) &bull; [Repository](https://github.com/akm2006/AquaQoS) &bull; [Onchain Proof](https://aquaqos.vercel.app/onchain/) &bull; [Docs](https://aquaqos.vercel.app/docs/) &bull; [Router (`0xE2EE…5496`)](https://sepolia.etherscan.io/address/0xE2EE332421bb0aE4177d0dE764ce5969bA0A5496) &bull; [Sourcify](https://repo.sourcify.dev/11155111/0xE2EE332421bb0aE4177d0dE764ce5969bA0A5496) &bull; [Vault (`0x22a3…C252`)](https://sepolia.etherscan.io/address/0x22a305FDB19C8856a427f4AEaB3264618Ca5C252)
+
+<details>
+  <summary>Architecture diagram</summary>
+  <br />
+  <div align="center">
+    <img src="https://raw.githubusercontent.com/akm2006/AquaQoS/main/docs/assets/capacity-guard.svg" alt="AquaQoS CAPACITY_GUARD Architecture" width="820" />
+  </div>
+</details>
+
+---
+
+#### 3. [Stellalpha](https://stellalpha.xyz) — Autonomous Non-Custodial Intent & Execution Layer
+> *Sub-second trade intent detection and allocation-weight execution on Solana SVM.*
+
+- **Problem:** Copy-trading bots blindly mirror raw wallet transactions. Heterogeneous follower balances cause portfolio drift, front-running slippage, and custodial key risk.
+- **Architecture:**
+  - Dual ingestion pairing **Yellowstone gRPC** (~200ms signature capture) with **Helius Enhanced Webhooks** and Upstash Redis atomic locks.
+  - Custom Rust **SevenLabs Carbon SVM parser** decoding instructions at the source for Jupiter, Raydium, and Meteora.
+  - On-chain Anchor vault program (`stellalpha_vault`) implementing isolated `UserVault -> TraderState` PDAs with delegated Jupiter swap policies (zero withdrawal rights).
+  - Asymmetric execution policy that drops stale BUYs older than 10s while guaranteeing exits.
+- **Stack:** `Solana SVM` &bull; `Rust` &bull; `Anchor` &bull; `Yellowstone gRPC` &bull; `SevenLabs Carbon` &bull; `Jupiter SDK` &bull; `Redis` &bull; `TypeScript`
+- **Links:** [Live App (stellalpha.xyz)](https://stellalpha.xyz) &bull; [App Repository](https://github.com/akm2006/stellalpha) &bull; [Vault Program](https://github.com/akm2006/stellalpha_vault) &bull; [Whitepaper (PDF)](https://stellalpha.xyz/whitepaper.pdf) &bull; [DoraHacks BUIDL](https://dorahacks.io/buidl/32072)
+
+---
+
+#### 4. [Vayyl](https://vayyl.vercel.app) — Confidential Settlement Infrastructure for Stellar Soroban
 > *Zero-knowledge private balance and shielded settlement pools on native Soroban BN254.*
 
 - **Problem:** Public ledgers turn every treasury movement, trade strategy, supplier payment, and payroll transfer into permanently exposed public metadata.
@@ -56,90 +109,62 @@ Building high-throughput SVM instruction parsers, confidential Soroban protocols
   - Circom Groth16 circuits using Poseidon2 hashing for note commitments and nullifier generation, verified on-chain via **native Soroban BN254 host functions**.
   - Client-side browser Web Worker proof generation inside Next.js (zero private key or witness data leaves the client device).
   - Decoupled transaction relayer service deployed on Railway for fee-bumped anonymous withdrawals.
-- **Tech Stack:** `Stellar Soroban` &bull; `Rust` &bull; `Circom 2.x` &bull; `Groth16` &bull; `Poseidon2` &bull; `BN254 Host Functions` &bull; `snarkjs` &bull; `Railway`
-- **Verified Links:** [Live DApp (vayyl.vercel.app)](https://vayyl.vercel.app) &bull; [Protocol Docs Repository](https://github.com/akm2006/Vayyl-docs) &bull; [Testnet Fixed-Note Pool Contract](https://stellar.expert/explorer/testnet/contract/CBUNTVFHCNN5CYNA3TLTSWPVYX5ED5V6W6X3Y5EAHUOZYJRUPYNAX33A)
+- **Stack:** `Stellar Soroban` &bull; `Rust` &bull; `Circom 2.x` &bull; `Groth16` &bull; `Poseidon2` &bull; `BN254 Host Functions` &bull; `snarkjs` &bull; `Railway`
+- **Links:** [Live DApp (vayyl.vercel.app)](https://vayyl.vercel.app) &bull; [Protocol Docs](https://github.com/akm2006/Vayyl-docs) &bull; [Testnet Fixed-Note Pool Contract](https://stellar.expert/explorer/testnet/contract/CBUNTVFHCNN5CYNA3TLTSWPVYX5ED5V6W6X3Y5EAHUOZYJRUPYNAX33A)
 
 ---
 
-#### 3. [TaskMarket402](https://github.com/akm2006/TaskMarket402) — Mission Budget WorkGraph for Autonomous Agent Teams
+<details>
+  <summary><b>More Shipped Systems</b> — TaskMarket402, ProofDrop, WattWave &amp; Synapse Yield</summary>
+  <br />
+
+#### 5. [TaskMarket402](https://github.com/akm2006/TaskMarket402) — Mission Budget WorkGraph for Autonomous Agent Teams
 > *Connecting scoped MetaMask permissions to machine-to-machine x402 HTTP micropayments.*
 
-- **Problem:** Multi-agent autonomous swarms either require manual user signatures for every subtask API call or demand dangerous full private key custody.
-- **Architecture:**
-  - Single bounded budget permission granted via **MetaMask Smart Accounts** (ERC-7715 / ERC-7710 / EIP-7702).
-  - Manager Agent splits mission budgets into sub-budgets and delegates payments to specialist agents (Contract Scanner, Wallet Profiler, Market Context).
-  - Integrated **x402 HTTP payment protocol** on Base Sepolia for stateless machine-to-machine paid API endpoints without human re-signing.
-  - Interactive ReactFlow WorkGraph rendering real-time budget trails, payment receipts, and blocked safety gates.
-- **Tech Stack:** `ERC-7710` &bull; `ERC-7715` &bull; `x402 Protocol` &bull; `MetaMask Smart Accounts` &bull; `Base Sepolia` &bull; `ReactFlow` &bull; `TypeScript`
-- **Verified Links:** [Code Repository](https://github.com/akm2006/TaskMarket402) &bull; *Proven on Base Sepolia Testnet*
+- Single bounded budget permission granted via **MetaMask Smart Accounts** (ERC-7715 / ERC-7710 / EIP-7702).
+- Manager Agent splits mission budgets into sub-budgets and delegates payments to specialist agents (Contract Scanner, Wallet Profiler, Market Context).
+- Stateless **x402 HTTP payment protocol** on Base Sepolia + interactive ReactFlow WorkGraph rendering real-time budget trails, payment receipts, and blocked safety gates.
+- **Stack:** `ERC-7710` &bull; `ERC-7715` &bull; `x402` &bull; `MetaMask Smart Accounts` &bull; `Base Sepolia` &bull; `ReactFlow` &bull; `TypeScript`
+- **Links:** [Code Repository](https://github.com/akm2006/TaskMarket402) &bull; *Proven on Base Sepolia Testnet*
 
----
-
-#### 4. ProofDrop — ZK Private Eligibility & Anti-Duplicate Claim Protocol
+#### 6. ProofDrop — ZK Private Eligibility & Anti-Duplicate Claim Protocol
 > *Poseidon Merkle membership proofs and on-chain nullifiers on Stellar Soroban.*
 
-- **Problem:** Distributing grants, scholarships, or airdrops requires validating user eligibility without exposing identity, while strictly preventing duplicate claims (Sybil resistance).
-- **Architecture:**
-  - Circom eligibility circuits proving knowledge of a secret committed to a Poseidon Merkle tree without revealing the leaf index or recipient identity.
-  - Soroban smart contracts atomically verifying Groth16 proofs, registering nullifier hashes, and rejecting duplicate claims with error `NullifierAlreadyUsed`.
-- **Tech Stack:** `Circom 2.x` &bull; `SnarkJS` &bull; `Poseidon Merkle Tree` &bull; `Stellar Soroban` &bull; `Rust` &bull; `Freighter`
-- **Verified Links:** [Verified Claim Transaction](https://stellar.expert/explorer/testnet/tx/ff7ba75035894be52b70f3856cd772cb5e6d6077ccaad9913d20ee5034848197) &bull; [Verifier Contract](https://stellar.expert/explorer/testnet/contract/CAL5F45XD77LBE52HOHM6AFC3S6LH4LV767ONRHHR6PFAFZT5IW6T3ZU) &bull; [Campaign Contract](https://stellar.expert/explorer/testnet/contract/CC2MFYRDIMCTFUZACW5MG3OO4MTDQOVXWJTZ5J24PW7WAC4D3TOKQ3SO)
+- Circom eligibility circuits proving knowledge of a secret committed to a Poseidon Merkle tree without revealing the leaf index or recipient identity.
+- Soroban smart contracts atomically verifying Groth16 proofs, registering nullifier hashes, and rejecting duplicate claims with error `NullifierAlreadyUsed`.
+- **Stack:** `Circom 2.x` &bull; `SnarkJS` &bull; `Poseidon Merkle Tree` &bull; `Stellar Soroban` &bull; `Rust` &bull; `Freighter`
+- **Links:** [Claim Transaction](https://stellar.expert/explorer/testnet/tx/ff7ba75035894be52b70f3856cd772cb5e6d6077ccaad9913d20ee5034848197) &bull; [Verifier Contract](https://stellar.expert/explorer/testnet/contract/CAL5F45XD77LBE52HOHM6AFC3S6LH4LV767ONRHHR6PFAFZT5IW6T3ZU) &bull; [Campaign Contract](https://stellar.expert/explorer/testnet/contract/CC2MFYRDIMCTFUZACW5MG3OO4MTDQOVXWJTZ5J24PW7WAC4D3TOKQ3SO)
 
----
-
-#### 5. [WattWave](https://wattwave.vercel.app) — IoT Energy Telemetry & Control Plane
+#### 7. [WattWave](https://wattwave.vercel.app) — IoT Energy Telemetry & Control Plane
 > *Full-stack IoT energy monitoring system with True RMS AC DSP and MQTT WebSockets command center.*
 
-- **Problem:** Monitoring real-time power consumption and remote appliance switching typically relies on closed proprietary hardware with high latency.
-- **Architecture:**
-  - Custom ESP32 C++ firmware with continuous ADC sampling calculating **True RMS AC voltage, current, active power, and power factor**.
-  - Software noise-gating filter eliminating ADC offset drift and sensor idle noise.
-  - Bidirectional **MQTT over WebSockets** pipeline enabling millisecond-latency telemetry reporting and instantaneous relay control.
-- **Tech Stack:** `ESP32 (C++)` &bull; `FreeRTOS` &bull; `MQTT WebSockets` &bull; `Next.js 14` &bull; `Recharts` &bull; `Supabase`
-- **Verified Links:** [Live App (wattwave.vercel.app)](https://wattwave.vercel.app) &bull; [Code Repository](https://github.com/akm2006/wattwave)
+- Custom ESP32 C++ firmware with continuous ADC sampling calculating **True RMS AC voltage, current, active power, and power factor**, with software noise-gating.
+- Bidirectional **MQTT over WebSockets** pipeline for low-latency telemetry reporting and relay control.
+- **Stack:** `ESP32 (C++)` &bull; `FreeRTOS` &bull; `MQTT WebSockets` &bull; `Next.js 14` &bull; `Recharts` &bull; `Supabase`
+- **Links:** [Live App (wattwave.vercel.app)](https://wattwave.vercel.app) &bull; [Code Repository](https://github.com/akm2006/wattwave)
 
----
-
-#### 6. [Synapse Yield](https://github.com/akm2006/synapse-yield) — Automated DeFi Yield Optimizer (Monad Testnet)
+#### 8. [Synapse Yield](https://github.com/akm2006/synapse-yield) — Automated DeFi Yield Optimizer (Monad Testnet)
 > *Scoped MetaMask keeper delegations and ERC-4337 UserOperations for non-custodial rebalancing.*
 
-- **Problem:** Yield optimization across liquidity pools forces users to execute continuous manual transactions or surrender fund custody.
-- **Architecture:**
-  - Non-custodial automated yield rebalancer orchestrating staking positions across Kintsu (`sMON`) and Magma (`gMON`) on Monad Testnet.
-  - Implemented the **MetaMask Delegation Toolkit** (ERC-7710) for scoped EIP-712 keeper permissions (rebalancing rights without withdrawal rights).
-  - ERC-4337 UserOperation batching and submission via Pimlico bundler and EntryPoint contract.
-- **Tech Stack:** `Monad Testnet` &bull; `ERC-4337` &bull; `MetaMask Delegation Toolkit` &bull; `Pimlico Bundler` &bull; `Envio Indexer` &bull; `Solidity`
-- **Verified Links:** [Code Repository](https://github.com/akm2006/synapse-yield) &bull; [HackQuest Project Page](https://www.hackquest.io/projects/MetaMask-Smart-Accounts-x-Monad-Dev-Cook-Off-Synapse-Yield) &bull; [Demo Video](https://www.youtube.com/watch?v=LlatPV-aHzg)
+- Non-custodial yield rebalancer orchestrating staking positions across Kintsu (`sMON`) and Magma (`gMON`) on Monad Testnet via ERC-7710 scoped EIP-712 keeper permissions.
+- ERC-4337 UserOperation batching and submission via Pimlico bundler and EntryPoint contract.
+- **Stack:** `Monad Testnet` &bull; `ERC-4337` &bull; `MetaMask Delegation Toolkit` &bull; `Pimlico` &bull; `Envio` &bull; `Solidity`
+- **Links:** [Code Repository](https://github.com/akm2006/synapse-yield) &bull; [HackQuest Page](https://www.hackquest.io/projects/MetaMask-Smart-Accounts-x-Monad-Dev-Cook-Off-Synapse-Yield) &bull; [Demo Video](https://www.youtube.com/watch?v=LlatPV-aHzg)
+
+</details>
 
 ---
 
-### 🛠️ Systems & Cryptography Engineering Stack
+### Engineering Stack
 
-```
-Systems & Protocol  : Rust • Solana SVM • Anchor • Yellowstone gRPC • Carbon Parser • Stellar Soroban • Solidity • Foundry
-Zero-Knowledge      : Circom 2.x • SnarkJS • Groth16 • Poseidon2 • Merkle Trees • Nullifiers • BN254 Host Functions
-Autonomous Rails    : x402 Micropayments • MetaMask Smart Accounts (ERC-7715/7710) • 1Shot Relayer • Multi-Agent WorkGraphs
-Telemetry & Runtime : ESP32 C++ • FreeRTOS • True RMS DSP • MQTT WebSockets • Next.js 15 • React 19 • TypeScript • Tailwind v4
-```
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana" />
-  <img src="https://img.shields.io/badge/Soroban-000000?style=flat-square&logo=stellar&logoColor=white" alt="Soroban" />
-  <img src="https://img.shields.io/badge/Circom_2.x-27272a?style=flat-square&logo=chainlink&logoColor=ffd600" alt="Circom" />
-  <img src="https://img.shields.io/badge/Groth16_BN254-18181b?style=flat-square&logo=shield&logoColor=10b981" alt="ZK" />
-  <img src="https://img.shields.io/badge/x402_Payments-ffd600?style=flat-square&logoColor=black&color=ffd600" alt="x402" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
-  <img src="https://img.shields.io/badge/Foundry-18181b?style=flat-square&logo=ethereum&logoColor=white" alt="Foundry" />
-  <img src="https://img.shields.io/badge/ESP32_C++-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-</p>
+- **Systems & Networking:** Rust, Win32, Windows Filtering Platform (WFP), WireGuardNT, Wintun / MASQUE, `sing-box`
+- **On-Chain & Protocol:** Solidity, Hardhat 3, `forge-std`, 1inch Aqua / SwapVM, Solana SVM, Anchor, Yellowstone gRPC, Carbon Parser, Stellar Soroban
+- **Zero-Knowledge & Agent Rails:** Circom 2.x, SnarkJS, Groth16, Poseidon2, BN254 Host Functions, x402, MetaMask Smart Accounts (ERC-7710 / 7715)
+- **Web & Embedded:** TypeScript, Next.js, React, Redis, ESP32 C++, FreeRTOS, MQTT WebSockets
 
 ---
 
-### 📦 Developer Tools & Open-Source Utilities
+### Developer Tools & Open-Source Utilities
 
 | Package / Repository | Description | Domain & Stack |
 | :--- | :--- | :--- |
@@ -151,25 +176,20 @@ Telemetry & Runtime : ESP32 C++ • FreeRTOS • True RMS DSP • MQTT WebSocket
 
 ---
 
-### 📊 GitHub Activity & Telemetry
+### GitHub Activity
 
 <div align="center">
   <a href="https://github.com/akm2006">
-    <img src="https://streak-stats.demolab.com/?user=akm2006&theme=dark&background=09090b&border=27272a&stroke=ffd600&ring=ffd600&fire=ffd600&currStreakNum=ffd600&sideNums=e4e4e7&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" width="85%" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/akm2006">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akm2006&theme=github_dark" alt="GitHub Profile Details" width="85%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akm2006&theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akm2006&theme=default" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akm2006&theme=github_dark" alt="GitHub Profile Details" width="85%" />
+    </picture>
   </a>
 </div>
 
 ---
 
 <div align="center">
-  <sub>"Engineering systems where users maintain complete capital custody and state transitions are mathematically verified."</sub><br />
   <sub>&copy; 2026 Aakash Mandal &bull; <a href="https://x.com/aakashbeyond">@aakashbeyond</a></sub>
 </div>
